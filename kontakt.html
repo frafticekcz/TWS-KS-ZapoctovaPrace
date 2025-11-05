@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontakt - Kavárna U Ztracené Lžičky - adresa, otevírací doba, mapa">
+    <title>Kontakt - Kavárna U Ztracené Lžičky</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="res/css/style.css">
+</head>
+<body>
+    <!-- Navigace -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-coffee"></i> Kavárna U Ztracené Lžičky
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Domů</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galerie.html">Galerie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="kontakt.html">Kontakt</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="display-4 text-center">Kontakt</h1>
+            <p class="lead text-center">Najdete nás v srdci Prahy, těšíme se na vaši návštěvu!</p>
+        </div>
+    </header>
+
+    <!-- Contact Content -->
+    <main class="py-5">
+        <div class="container">
+            <!-- Kontaktní informace a formulář -->
+            <div class="row mb-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="mb-4"><i class="fas fa-info-circle text-primary"></i> Kontaktní informace</h2>
+                    
+                    <div class="contact-info p-4 bg-light rounded shadow-sm mb-4">
+                        <h5><i class="fas fa-map-marker-alt text-primary"></i> Adresa</h5>
+                        <p class="mb-3">
+                            Kavárna U Ztracené Lžičky<br>
+                            Ztracených iluzí 42<br>
+                            110 00 Praha 1 - Staré Město
+                        </p>
+
+                        <h5><i class="fas fa-phone text-primary"></i> Telefon</h5>
+                        <p class="mb-3">
+                            <a href="tel:+420123456789" class="text-decoration-none">+420 123 456 789</a>
+                        </p>
+
+                        <h5><i class="fas fa-envelope text-primary"></i> E-mail</h5>
+                        <p class="mb-3">
+                            <a href="mailto:info@ztracenalzicka.cz" class="text-decoration-none">info@ztracenalzicka.cz</a>
+                        </p>
+
+                        <h5><i class="fas fa-clock text-primary"></i> Otevírací doba</h5>
+                        <table class="table table-sm table-borderless mb-0">
+                            <tbody>
+                                <tr>
+                                    <td>Pondělí - Pátek:</td>
+                                    <td class="text-end fw-bold">7:00 - 19:00</td>
+                                </tr>
+                                <tr>
+                                    <td>Sobota:</td>
+                                    <td class="text-end fw-bold">9:00 - 18:00</td>
+                                </tr>
+                                <tr>
+                                    <td>Neděle:</td>
+                                    <td class="text-end fw-bold">10:00 - 17:00</td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2" class="text-muted"><small>Státní svátky: 10:00 - 16:00</small></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="social-media p-4 bg-light rounded shadow-sm">
+                        <h5><i class="fas fa-share-alt text-primary"></i> Sledujte nás na sociálních sítích</h5>
+                        <div class="d-flex gap-3 mt-3">
+                            <a href="#" class="btn btn-outline-primary">
+                                <i class="fab fa-facebook fa-2x"></i>
+                            </a>
+                            <a href="#" class="btn btn-outline-danger">
+                                <i class="fab fa-instagram fa-2x"></i>
+                            </a>
+                            <a href="#" class="btn btn-outline-info">
+                                <i class="fab fa-twitter fa-2x"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <h2 class="mb-4"><i class="fas fa-envelope-open-text text-primary"></i> Napište nám</h2>
+                    <div class="contact-form p-4 bg-light rounded shadow-sm">
+                        <form>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Jméno a příjmení <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="name" required placeholder="Zadejte vaše jméno">
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">E-mail <span class="text-danger">*</span></label>
+                                <input type="email" class="form-control" id="email" required placeholder="vas@email.cz">
+                            </div>
+                            <div class="mb-3">
+                                <label for="phone" class="form-label">Telefon</label>
+                                <input type="tel" class="form-control" id="phone" placeholder="+420 123 456 789">
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Předmět <span class="text-danger">*</span></label>
+                                <select class="form-select" id="subject" required>
+                                    <option value="">Vyberte předmět...</option>
+                                    <option value="reservation">Rezervace stolu</option>
+                                    <option value="catering">Catering služby</option>
+                                    <option value="feedback">Zpětná vazba</option>
+                                    <option value="other">Jiné</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Zpráva <span class="text-danger">*</span></label>
+                                <textarea class="form-control" id="message" rows="5" required placeholder="Napište nám vaši zprávu..."></textarea>
+                            </div>
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="gdpr" required>
+                                <label class="form-check-label" for="gdpr">
+                                    Souhlasím se zpracováním osobních údajů <span class="text-danger">*</span>
+                                </label>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">
+                                <i class="fas fa-paper-plane"></i> Odeslat zprávu
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mapa -->
+            <section class="mb-5">
+                <h2 class="mb-4 text-center"><i class="fas fa-map text-primary"></i> Jak se k nám dostanete</h2>
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="map-container rounded shadow">
+                            <!-- Google Maps iframe - Václavské náměstí, Praha (vtipná lokace v centru) -->
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2560.1876754920465!2d14.425870976842384!3d50.08127597151809!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b94ed8c5c6077%3A0xf7c7c0c3e3e3c3e3!2sV%C3%A1clavsk%C3%A9%20n%C3%A1m%C4%9Bst%C3%AD%2C%20110%2000%20Nov%C3%A9%20M%C4%9Bsto!5e0!3m2!1scs!2scz!4v1699999999999!5m2!1scs!2scz" 
+                                width="100%" 
+                                height="450" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Mapa - Kavárna U Ztracené Lžičky">
+                            </iframe>
+                        </div>
+                        <div class="alert alert-info mt-4">
+                            <h5><i class="fas fa-subway text-primary"></i> Jak se k nám dostat:</h5>
+                            <ul class="mb-0">
+                                <li><strong>Metro:</strong> Stanice Můstek (linky A, B) - 3 minuty chůze</li>
+                                <li><strong>Tramvaj:</strong> Zastávka Václavské náměstí (linky 3, 9, 14, 24) - 1 minuta chůze</li>
+                                <li><strong>Parkování:</strong> Parkovací dům Savarin (200m), Palác Lucerna (150m)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Často kladené otázky -->
+            <section>
+                <h2 class="mb-4 text-center"><i class="fas fa-question-circle text-primary"></i> Často kladené otázky</h2>
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="accordion" id="faqAccordion">
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                        Je nutná rezervace?
+                                    </button>
+                                </h3>
+                                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Rezervace není nutná, ale doporučujeme ji zejména o víkendech a svátcích, kdy máme plno. Můžete nám zavolat nebo napsat e-mail.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                        Máte bezplatné Wi-Fi?
+                                    </button>
+                                </h3>
+                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Ano, všem našim hostům nabízíme bezplatné Wi-Fi připojení. Heslo získáte u personálu.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                        Máte bezbariérový přístup?
+                                    </button>
+                                </h3>
+                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Ano, naše kavárna je plně bezbariérová včetně toalet.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                        Můžeme si přivést psa?
+                                    </button>
+                                </h3>
+                                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Samozřejmě! Pejsci jsou u nás vítáni. Pro vaše čtyřnohé kamarády máme připravenou i misku s vodou.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h5><i class="fas fa-coffee"></i> Kavárna U Ztracené Lžičky</h5>
+                    <p class="mb-0">Vaše útulné místo pro skvělou kávu a domácí dezerty</p>
+                </div>
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h5><i class="fas fa-map-marker-alt"></i> Kontakt</h5>
+                    <p class="mb-0">
+                        Ztracených iluzí 42<br>
+                        110 00 Praha 1<br>
+                        Tel: +420 123 456 789
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <h5><i class="fas fa-share-alt"></i> Sledujte nás</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-2x"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-2x"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-3 bg-white">
+            <p class="text-center mb-0">&copy; 2025 Kavárna U Ztracené Lžičky. Všechna práva vyhrazena.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
