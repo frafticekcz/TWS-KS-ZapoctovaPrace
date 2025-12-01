@@ -2,7 +2,7 @@
    Kavárna U Ztracené Lžičky - CSS
    =================================== */
 
-/* Základní proměnné - kávové barvy */
+/* Základní proměnné */
 :root {
     --primary-color: #6f4e37;
     --secondary-color: #a67c52;
@@ -422,7 +422,6 @@ html {
     scroll-behavior: smooth;
 }
 
-/* Zkrášlení scrollbaru (pouze pro Webkit prohlížeče) */
 ::-webkit-scrollbar {
     width: 10px;
 }
